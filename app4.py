@@ -85,7 +85,7 @@ section[data-testid="stSidebar"] {background-color: #F3F4F6;}
 # Load data
 @st.cache_data
 def load_data():
-    df = pd.read_csv("/Users/domo/Library/Mobile Documents/com~apple~CloudDocs/Desktop/University/Master/Semester 3/Courses/Data Analytics/code/II/project/M5/Individual/WHO-COVID-19-global-data.csv")
+    df = pd.read_csv("WHO-COVID-19-global-data.csv")
     df["Date_reported"] = pd.to_datetime(df["Date_reported"])
     df[["New_cases", "Cumulative_cases", "New_deaths", "Cumulative_deaths"]] = df[
         ["New_cases", "Cumulative_cases", "New_deaths", "Cumulative_deaths"]
